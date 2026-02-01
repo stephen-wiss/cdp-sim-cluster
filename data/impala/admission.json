@@ -1,0 +1,13 @@
+{
+    "pools": {
+      "bi": {
+        "max_concurrent": 10,
+        "max_queue": 50
+      },
+      "etl": {
+        "max_concurrent": 2,
+        "max_queue": 10
+      }
+    }
+  }
+  

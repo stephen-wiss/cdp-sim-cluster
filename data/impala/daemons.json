@@ -1,0 +1,6 @@
+[
+    { "host": "impala01", "web_port": 25000 },
+    { "host": "impala02", "web_port": 25000 },
+    { "host": "impala03", "web_port": 25000 }
+  ]
+  
