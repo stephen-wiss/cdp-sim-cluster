@@ -12,6 +12,12 @@ against a “cluster” whose behavior is controlled by editing text files.
 This is **not** a workload simulator, scheduler, or cost model.
 It is a mock control plane.
 
+
+GET /impala/queries
+GET /impala/daemons
+GET /impala/admission
+GET /impala/cluster_metrics
+
 ---
 
 ## Current Scope (Phase 1)
@@ -23,7 +29,9 @@ It is a mock control plane.
 - Hive
 - YARN
 
----
+uvicorn server:app --host 0.0.0.0 --port 25000
 
-## Directory Structure
+curl http://localhost:25000/impala/queries
+curl http://localhost:25000/impala/daemons
+
 
