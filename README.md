@@ -29,4 +29,8 @@ curl http://localhost:25000/impala/queries
 curl http://localhost:25000/impala/daemons
 
 
+ln -sf data/impala/scenarios/bi_steady.json data/impala/queries.json
+
+
+
 
